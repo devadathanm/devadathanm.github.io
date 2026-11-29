@@ -1,21 +1,19 @@
 {
   "experience": [
     {
-      "title": "Mechanical Engineer, Design & Prototyping",
-      "org": "Agrowtein Labs",
-      "when": "2024 to 2025",
       "points": [
-        "Optimized machine components through hands-on fabrication and fitment testing.",
-        "Resolved shop-floor assembly bottlenecks via rapid design modifications."
-      ]
+        "Support the structural design and analysis of subsea and offshore equipment. Prepare and review 3D models and engineering drawings. Perform structural calculations and checks to verify strength and stability. Coordinate with senior engineers and project teams on design revisions and documentation.  Shorter alternative ("
+      ],
+      "title": "Junior Structural Engineer",
+      "org": "Falcon Subsea"
     },
     {
-      "title": "Mechanical Faculty & CAD Trainer",
-      "org": "CADD Centre, Kottayam",
-      "when": "2025 to 2026",
+      "title": "Operations Department Coordinator",
+      "org": "IIEMS",
+      "when": "",
       "points": [
-        "Mentored trainees through practical capstone modeling projects.",
-        "Bridged classroom software training with industrial drafting standards."
+        "Managed schedules, task delegation, and departmental communication.",
+        "Ensured streamlined execution of internal operational workflows."
       ]
     },
     {
@@ -28,20 +26,22 @@
       ]
     },
     {
-      "title": "Operations Department Coordinator",
-      "org": "IIEMS",
-      "when": "",
+      "title": "Mechanical Faculty & CAD Trainer",
+      "org": "CADD Centre, Kottayam",
+      "when": "2025 to 2026",
       "points": [
-        "Managed schedules, task delegation, and departmental communication.",
-        "Ensured streamlined execution of internal operational workflows."
+        "Mentored trainees through practical capstone modeling projects.",
+        "Bridged classroom software training with industrial drafting standards."
       ]
     },
     {
+      "title": "Mechanical Engineer, Design & Prototyping",
+      "org": "Agrowtein Labs",
+      "when": "2024 to 2025",
       "points": [
-        "Support the structural design and analysis of subsea and offshore equipment. Prepare and review 3D models and engineering drawings. Perform structural calculations and checks to verify strength and stability. Coordinate with senior engineers and project teams on design revisions and documentation.  Shorter alternative ("
-      ],
-      "title": "Junior Structural Engineer",
-      "org": "Falcon Subsea"
+        "Optimized machine components through hands-on fabrication and fitment testing.",
+        "Resolved shop-floor assembly bottlenecks via rapid design modifications."
+      ]
     }
   ],
   "education": [
