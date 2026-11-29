@@ -1,21 +1,21 @@
 {
   "experience": [
     {
-      "title": "Mechanical Faculty & CAD Trainer",
-      "org": "CADD Centre, Kottayam",
-      "when": "2025 to 2026",
-      "points": [
-        "Mentored trainees through practical capstone modeling projects.",
-        "Bridged classroom software training with industrial drafting standards."
-      ]
-    },
-    {
       "title": "Mechanical Engineer, Design & Prototyping",
       "org": "Agrowtein Labs",
       "when": "2024 to 2025",
       "points": [
         "Optimized machine components through hands-on fabrication and fitment testing.",
         "Resolved shop-floor assembly bottlenecks via rapid design modifications."
+      ]
+    },
+    {
+      "title": "Mechanical Faculty & CAD Trainer",
+      "org": "CADD Centre, Kottayam",
+      "when": "2025 to 2026",
+      "points": [
+        "Mentored trainees through practical capstone modeling projects.",
+        "Bridged classroom software training with industrial drafting standards."
       ]
     },
     {
