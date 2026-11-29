@@ -1,24 +1,45 @@
 {
   "works": [
     {
-      "summary": "Portable, continuous-type auger mechanism with minimal water use.",
+      "summary": "Designed and fabricated a continuous, water-based cardamom cleaning machine using an inclined auger (screw conveyor) inside a two-chamber system. Built for small-scale farmers who need to save water and avoid damaging the pods.",
       "featured": true,
-      "build": "",
-      "status": "",
+      "build": "Research: Reviewed nine cleaning methods (immersion, steam, vibratory, rotary drum, spray, bubble, centrifugal, soaking and agitation, ultrasonic). Measured 300 pods from 26 plantations with a Vernier caliper (average length 15.14 mm, diameters about 9.3–10.4 mm) to size the machine around real pod dimensions.\nConcepts: Developed three concepts and combined their best features into a final two-chamber design. The first chamber separates impurities by density (light debris floats, good pods sink). The auger then carries the pods to the second chamber for a final wash.\nAuger design: 250 mm diameter, 75 mm inner shaft (30%), 1000 mm long (4:1 L/D), short pitch of 166.7 mm (⅔ of diameter), 10° incline, 60 rpm, 0.3 fill factor. The calculated capacity is about 2.6 t/hr (theoretical).\nFabrication: Built the auger flights with a custom hand-made forming tool. The cylinder (3 mm MS sheet, laser cut, rolled and MIG welded) and the chamber (laser cut, bench drilled, spot and MIG welded) were sealed with M-Seal and Araldite. The shaft is a 1 m hollow MS pipe (60 mm OD / 54 mm ID) with machined 25 mm stepped ends and a 6 × 8 × 60 mm keyway. It is driven by a 0.5 hp (370 W) single-phase motor through a reduction gearbox at about 93 rpm.\nFinish: Primer plus two coats of enamel for corrosion protection.\nPrototype: Made a scaled foam-sheet and PVC-pipe model first to check the concept before cutting steel.",
+      "status": "Completed (April 2025)",
       "label": "B.Tech Final Year",
       "title": "Cardamom Cleaning Machine",
-      "images": [],
+      "images": [
+        {
+          "src": "/images/screenshot-2026-11-29-214811.png",
+          "caption": "FINAL RESULT"
+        },
+        {
+          "src": "/images/screenshot-2026-11-29-214828.png",
+          "caption": "FINAL RESULT"
+        },
+        {
+          "src": "/images/screenshot-2026-11-29-215235.png",
+          "caption": "PROTOTYPE"
+        },
+        {
+          "src": "/images/screenshot-2026-11-29-215224.png",
+          "caption": "CAD DESIGN"
+        }
+      ],
       "tags": [
-        "Auger mechanism",
-        "Portable",
-        "Low water use"
+        "Machine Design",
+        "Auger / Screw Conveyor",
+        "Fabrication",
+        "MIG Welding",
+        "CAD",
+        "Prototyping",
+        "Team Project"
       ],
       "link": "",
       "id": "cardamom",
       "result": "",
       "category": "Academic",
       "stats": [],
-      "problem": ""
+      "problem": "Freshly harvested cardamom carries dust, dirt and husks. Cleaning it by hand is slow and labour-intensive, and many existing machines work in batches, use a lot of water, or damage the delicate pods. Small and medium farmers needed a compact, low-cost machine that cleans continuously and reuses water."
     },
     {
       "summary": "Automated garment steaming and folding, from concept sketches to fabrication.",
